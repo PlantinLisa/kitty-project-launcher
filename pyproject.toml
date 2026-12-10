@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kitty-project-launcher"
+version = "0.1.0"
+description = "Open configured projects in Neovim from a Kitty terminal."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+kitty-project-launcher = "project_launcher:main"
+
+[tool.setuptools]
+py-modules = ["project_launcher"]

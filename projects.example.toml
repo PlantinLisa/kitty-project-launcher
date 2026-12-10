@@ -1,0 +1,8 @@
+# Replace this folder with a project directory on your computer.
+
+[[projects]]
+name = "My Project"
+folder = "~/projects/my-project"
+
+# Uncomment the next line to set a startup file for the terminal launcher.
+# file = "main.py"
